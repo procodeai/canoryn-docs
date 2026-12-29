@@ -6,11 +6,11 @@ description: "Advanced action nodes in Canoryn Architect for power users."
 
 Meta-cognitive tools for controlling the agent itself and performing developer-level operations.
 
-## Architect & Beta Tools
+## Architect & Experimental Tools
 
-### Generate Workflow (Beta)
+### Generate Workflow (Experimental)
 
-> [!WARNING] Beta Feature
+> [!WARNING] Experimental
 > This action is experimental and may not always generate perfect graphs. It is intended for advanced users to prototype workflows via text description.
 
 |                 |                                                                                       |

@@ -13,7 +13,8 @@ The editor claims the shortcut that is actually free in Canoryn rather than the 
 | Find in file | ⌘F | Works in read-only files too |
 | Find next | ⌘G | |
 | Find previous | ⇧⌘G | |
-| Go to line | ⌘L | |
+| Go to line | ⌃G | |
+| Attach the selection to the chat | ⌘L | |
 | Go to symbol | ⇧⌘O | As VS Code |
 | Find in project | ⌥⌘F | ⇧⌘F is Focus Mode |
 | Jump to matching bracket | ⌃M | |

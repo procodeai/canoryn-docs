@@ -29,7 +29,7 @@ It is local-first: workflows and app configuration live on your Mac. If you use 
 
 ## Documentation Sections
 
-- **Guide**: installation, quick start, permissions, local processing, beta limitations, and troubleshooting.
+- **Guide**: installation, quick start, permissions, local processing, known limitations, and troubleshooting.
 - **Architect**: visual editor concepts, canvas behavior, wiring, grouping, and debugging.
 - **API / Actions**: public action references for system, AI, Spotify, and custom actions.
 - **Changelog**: documentation and release notes.

@@ -1,5 +1,5 @@
 ---
-description: "Fixes for common Canoryn issues on macOS — permissions, the first-launch security prompt, and integrations."
+description: "Fixes for common Canoryn issues on macOS — permissions, apps that will not open, and integrations."
 ---
 
 # Troubleshooting
@@ -8,14 +8,7 @@ Use this page when [[appName]] does not launch, cannot use permissions, or fails
 
 ## App Will Not Open
 
-If macOS blocks the app during beta:
-
-1. Open **Applications** in Finder.
-2. Control-click or right-click `[[appName]].app`.
-3. Choose **Open**.
-4. Confirm **Open**.
-
-If that does not work, download a fresh build from [canoryn.app/download](https://canoryn.app/download).
+[[appName]] is signed and notarized by Apple, so it opens like any Mac app. If macOS says it is damaged or blocks it, the download is incomplete or older than 0.6.2: delete it and download it again from [canoryn.app/download](https://canoryn.app/download).
 
 ## Microphone Does Not Work
 

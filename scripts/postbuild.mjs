@@ -16,6 +16,11 @@ function nestUnderDocs() {
   }
 }
 
+/** Pages that moved: old links keep working. Cloudflare Pages reads this at the site's root. */
+function writeRedirects() {
+  fs.writeFileSync(path.join(dist, "_redirects"), "/docs/guide/beta-limitations /docs/guide/known-limitations 301\n");
+}
+
 function copyPublicIntoDocs() {
   // VitePress default public dir is <srcDir>/public (repo root ./public).
   const candidates = [
@@ -77,7 +82,7 @@ function writeLlmsFull() {
     "guide/memory.md",
     "guide/permissions.md",
     "guide/local-processing.md",
-    "guide/beta-limitations.md",
+    "guide/known-limitations.md",
     "guide/troubleshooting.md",
     "architect/overview.md",
     "changelog.md",
@@ -114,6 +119,7 @@ function writeLlmsFull() {
 }
 
 nestUnderDocs();
+writeRedirects();
 copyPublicIntoDocs();
 writeLlmsFull();
 console.log("postbuild: nested dist/docs, copied public assets, wrote llms-full.txt");
