@@ -41,6 +41,10 @@ Built-in palettes (each with Light and Dark variants):
 
 The same resolved palette drives File, Review (unified and split), chat markdown code fences, progress diffs, and the Settings live preview. Foregrounds are nudged only as needed to keep a readable contrast floor on opaque **and** translucent canvases.
 
+## Your own themes
+
+From **0.7.0** a theme covers the app and the editor together. Start from any theme, adjust it, save it as your own, and import or export it as a file to share or move to another Mac.
+
 ## Typography
 
 Two contracts:

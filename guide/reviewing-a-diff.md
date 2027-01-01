@@ -18,6 +18,10 @@ Each file is a card: a header with its path and `+/−` counts, and the diff bel
 
 **Scrolling a long line sideways stays sideways.** A trackpad swipe commits to one axis for the whole gesture, so a sideways swipe scrolls the line and a downward one scrolls the list — never a stutter between the two.
 
+## Pictures and documents
+
+Changed images, SVG, PDF, video and Office files show as previews instead of a line of binary text. Since **0.7.0**.
+
 ## Nothing moves under you
 
 This is the property the rest of the page depends on, so it is worth stating plainly.

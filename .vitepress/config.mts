@@ -223,7 +223,7 @@ export default defineConfig({
           text: "Help",
           items: [
             { text: "Appearance", link: "/guide/appearance" },
-            { text: "Beta Limitations", link: "/guide/beta-limitations" },
+            { text: "Known limitations", link: "/guide/known-limitations" },
             { text: "Troubleshooting", link: "/guide/troubleshooting" },
           ],
         },

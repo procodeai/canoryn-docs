@@ -24,4 +24,8 @@ After a commit the card says what it did — which files, and the commit's hash 
 
 In the [Review workbench](/guide/review-workbench), each hunk and line has a box that shows where it is in Git's three trees: unstaged, staged, or partly staged. Tick to stage, untick to unstage. The split view lays staged and unstaged side by side, the way JetBrains IDEs do.
 
+## The commit graph
+
+The **Git** tab draws the repository's history with one colour per branch and labels for branches and tags. Filter it by branch, release or author. A commit, a pull request or a comparison opens in its own Review tab, so the one you were reading stays open.
+
 Badges on files, tab indicators and the change card follow a stage or a commit straight away, wherever you made it.

@@ -86,7 +86,7 @@ Agent replies may include an outcome such as fixed / explained / needs input, pl
 - **Unsaved drafts** and composer references stay private to the hosting chat session.
 - Concurrent edits use optimistic versions so a stale UI cannot overwrite a newer save from another session.
 
-## Limits (beta)
+## Limits
 
 - Anchor-health warnings in the UI are still maturing.
 - Project-wide annotation index / filter is not the primary surface yet — open threads from the file you are looking at.

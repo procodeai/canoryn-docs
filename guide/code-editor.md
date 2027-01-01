@@ -35,7 +35,8 @@ Colouring is rebuilt for what an edit could have changed, not for the whole file
 | :- | :---- |
 | Find in file | ⌘F |
 | Next / previous match | ⌘G / ⇧⌘G |
-| Go to line | ⌘L |
+| Go to line | ⌃G |
+| Attach the selection to the chat | ⌘L |
 | Go to symbol | ⇧⌘O |
 | Find in project | ⌥⌘F |
 | Jump to matching bracket | ⌃M |
@@ -74,7 +75,17 @@ Click a change mark or a deletion wedge — or press **⌥⏎** with the caret i
 - **Commit** — this change alone, with your message or one the model writes; **Amend** folds it into the last commit. After a commit the card says what it did, with **Undo**. See [Git & commits](/guide/git-and-commits).
 - **Copy** the old lines.
 
+From **0.7.0** the words that changed are marked inside the lines, and **Show All Changes** opens every change in the file at once; you keep typing while they are open.
+
 ↑ and ↓ on the card step to the neighbouring change. **Esc**, **✕** or a click elsewhere closes it.
+
+## Who wrote this line
+
+The author and date of the line you are on show at its end. Rest the pointer on them for the commit: its message, the line before and after it, and a way into Review.
+
+## Windows for your code
+
+A project can open in its own editor window, with the folder tree, tabs and comments, and a single tab can move to a window of its own. Closing the window puts its tabs back in the chat they came from. Quit and reopen Canoryn, and your windows, tabs and place in each file come back.
 
 ## Folding
 

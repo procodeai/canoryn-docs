@@ -17,7 +17,7 @@ Full docs dump for agents: https://canoryn.app/docs/llms-full.txt
 - [Memory](https://canoryn.app/docs/guide/memory): On-device memory system
 - [Permissions](https://canoryn.app/docs/guide/permissions): macOS permissions and privacy boundaries
 - [Local processing](https://canoryn.app/docs/guide/local-processing): What stays on-device vs cloud providers
-- [Beta limitations](https://canoryn.app/docs/guide/beta-limitations): Current beta constraints
+- [Known limitations](https://canoryn.app/docs/guide/known-limitations): What may still change, and known limits
 - [Troubleshooting](https://canoryn.app/docs/guide/troubleshooting): Common install and runtime issues
 
 ## Architect
@@ -37,7 +37,7 @@ Full docs dump for agents: https://canoryn.app/docs/llms-full.txt
 
 ## Product
 
-- [Download](https://canoryn.app/download): Public beta DMG for macOS
+- [Download](https://canoryn.app/download): Free DMG for macOS, signed and notarized
 - [Changelog](https://canoryn.app/changelog): Product release notes
 - [Docs changelog](https://canoryn.app/docs/changelog): Documentation release notes
 - [Pricing](https://canoryn.app/pricing): Plans and founding supporter

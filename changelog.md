@@ -1,5 +1,5 @@
 ---
-description: "Release notes for Canoryn — the latest macOS beta builds and what changed."
+description: "Release notes for Canoryn — the latest macOS builds and what changed."
 ---
 
 # Changelog

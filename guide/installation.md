@@ -1,5 +1,5 @@
 ---
-description: "Download and install Canoryn on macOS 15.4+, including the one-time first-launch security step for the current beta build."
+description: "Download and install Canoryn on macOS 15.4+, and what to allow on first launch."
 ---
 
 # Installation
